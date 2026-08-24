@@ -10,6 +10,10 @@ async and await is required
 <!-- Packages need  -->
 npm i dotenv
 npm i express
+________________________________________
+req.params => mostly used to send data
+req.body
+________________________________________
 npm i mongoose
 npm i cookie-parser 
 Cookie parser
